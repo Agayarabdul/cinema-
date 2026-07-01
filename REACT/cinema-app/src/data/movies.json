@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Avatar",
+    "genre": "Action, Adventure",
+    "director": "James Cameron",
+    "imdb": 7.8,
+    "img": "/images/avatar.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Interstellar",
+    "genre": "Sci-Fi",
+    "director": "Christopher Nolan",
+    "imdb": 8.7,
+    "img": "/images/interstellar.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Joker",
+    "genre": "Drama",
+    "director": "Todd Phillips",
+    "imdb": 8.4,
+    "img": "/images/joker.jpg"
+  }
+]

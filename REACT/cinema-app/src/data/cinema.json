@@ -1,0 +1,11 @@
+{
+  "name": "Cinema Plus",
+  "address": "Baku, Azerbaijan",
+  "rating": 4.8,
+  "feedback": [
+    "Very comfortable seats.",
+    "Excellent sound quality.",
+    "Friendly staff.",
+    "Clean cinema halls."
+  ]
+}
